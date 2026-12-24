@@ -1,0 +1,68 @@
+.btn1:hover{
+  background-color: #FFA500;
+  transform: scale(1.10)
+}
+.btn2:hover{
+  background-color: #FFA500;
+  transform: scale(1.10)
+}
+.btn3:hover{
+  background-color: #FFA500;
+  transform: scale(1.10)
+}
+.btn4:hover{
+  background-color: #FFA500;
+  transform: scale(1.10)
+}
+.btn5:hover{
+  background-color: #FFA500;
+  transform: scale(1.10)
+}
+.btn1:active{
+  background-color: #960018;
+  transform: scale(1.10)
+}
+.btn2:active{
+  background-color: #960018;
+  transform: scale(1.10)
+}
+.btn3:active{
+  background-color: #960018;
+  transform: scale(1.10)
+}
+.btn4:active{
+  background-color: #960018;
+  transform: scale(1.10)
+}
+.btn5:active{
+  background-color: #960018;
+  transform: scale(1.10)
+}
+nav a{
+  padding: 9px;
+  margin: 15px;
+  text-decoration: none;
+  background-color: #960018;
+  color: white;
+  border-radius: 12px;
+  
+}
+header h1{
+  text-align: center;
+}
+ footer{
+  background-color: #960018;
+  padding: 7px;
+  border: solid black;
+  border-radius: 12px;
+  max-width: 800px;
+  display: flex;
+  justify-content: center;
+  margin: 0 auto;
+  flex-direction: column;
+   text-align: center;
+}
+nav{
+  justify-content: center;
+  display: flex;
+}
