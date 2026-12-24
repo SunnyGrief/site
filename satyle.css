@@ -72,8 +72,8 @@ body{
   background-size: cover;
 }
 main{
-  display: flex;
-  justify-content: center;
+  display: grid;
+  
   
 }
 main p{
