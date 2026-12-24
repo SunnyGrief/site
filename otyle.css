@@ -1,0 +1,98 @@
+body{
+  background-image: url("sg.png");
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+ nav a{
+  padding: 9px;
+  margin: 15px;
+  text-decoration: none;
+  background-color: #960018;
+  color: white;
+  border-radius: 12px;
+}
+footer{
+  background-color: #960018;
+  padding: 7px;
+  border: solid black;
+  border-radius: 12px;
+  max-width: 800px;
+  display: flex;
+  justify-content: center;
+  margin: 0 auto;
+  flex-direction: column;
+}
+footer h3{
+  text-align: center;
+}
+nav{
+  display: flex;
+  justify-content: center;
+  
+}
+header h1{
+  text-align: center;
+}
+main{
+  display: flex;
+  flex-direction: row-reverse;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+}
+main p{
+  font-size: 22px;
+  color: red;
+  max-width: 600px;
+}
+.shlem p{
+ max-width: 600px;
+  color: red;
+  font-size: 22px;
+}
+.shlem{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+}
+.btn1:hover{
+  background-color: #FFA500;
+  transform: scale(1.10)
+}
+.btn2:hover{
+  background-color: #FFA500;
+  transform: scale(1.10)
+}
+.btn3:hover{
+  background-color: #FFA500;
+  transform: scale(1.10)
+}
+.btn4:hover{
+  background-color: #FFA500;
+  transform: scale(1.10)
+}
+.btn5:hover{
+  background-color: #FFA500;
+  transform: scale(1.10)
+}
+.btn1:active{
+  background-color: #960018;
+  transform: scale(1.10)
+}
+.btn2:active{
+  background-color: #960018;
+  transform: scale(1.10)
+}
+.btn3:active{
+  background-color: #960018;
+  transform: scale(1.10)
+}
+.btn4:active{
+  background-color: #960018;
+  transform: scale(1.10)
+}
+.btn5:active{
+  background-color: #960018;
+  transform: scale(1.10)
+}
