@@ -1,6 +1,7 @@
 body{
   background-image: url("sg.png");
   background-repeat: no-repeat;
+  background-size: cover;
 }
 nav a{
   padding: 9px;
@@ -48,6 +49,7 @@ nav{
   padding: 0 20px;
   display: flex;
   justify-content: center;
+  align-items: center;
 }
 p{
   font-size: 20px;
