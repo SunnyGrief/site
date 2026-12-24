@@ -81,3 +81,6 @@ main p{
   font-size: 22px;
   max-width: 400px;
 }
+main h3{
+  max-width: 400px;
+}
