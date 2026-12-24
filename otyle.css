@@ -96,3 +96,6 @@ main p{
   background-color: #960018;
   transform: scale(1.10)
 }
+img{
+  width: 300px;
+}
