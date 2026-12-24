@@ -71,3 +71,12 @@ body{
   background-repeat: no-repeat;
   background-size: cover;
 }
+main{
+  display: flex;
+  justify-content: center;
+  
+}
+main p{
+  font-size: 22px;
+  max-width: 500px;
+}
