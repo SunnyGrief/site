@@ -19,6 +19,7 @@ main p{
   font-size: 22px;
   max-width: 600px;
   text-align: center;
+  color: red;
 }
 nav{
   display: flex;
