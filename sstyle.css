@@ -1,0 +1,49 @@
+body{
+  background-image: url("sg.png");
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+nav a{
+  padding: 9px;
+  margin: 15px;
+  text-decoration: none;
+  background-color: #960018;
+  color: white;
+  border-radius: 12px;
+  
+}
+h1{
+  text-align: center;
+}
+main p{
+  font-size: 22px;
+  max-width: 600px;
+  text-align: center;
+}
+nav{
+  display: flex;
+  justify-content: center;
+}
+main{
+  display: flex;
+  justify-content: center;
+}
+.hui{
+  display: grid;
+  
+}
+ footer{
+  background-color: #960018;
+  padding: 7px;
+  border: solid black;
+  border-radius: 12px;
+  max-width: 800px;
+  display: flex;
+  justify-content: center;
+  margin: 0 auto;
+  flex-direction: column;
+   text-align: center;
+}
+.hhh{
+  max-width: 400px;
+}
